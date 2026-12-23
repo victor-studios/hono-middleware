@@ -19,10 +19,10 @@ importers:
         version: 3.0.3
       '@cloudflare/vitest-plugin':
         specifier: ^1.5.1
-        version: 1.5.1(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.5)(vitest@4.1.10)
+        version: 1.5.1(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.5)(vitest@4.1.10)
       '@cloudflare/workers-types':
-        specifier: ^4.20250612.0
-        version: 4.20260702.1
+        specifier: ^5.20261214.1
+        version: 5.20261214.1
       '@hono/eslint-config':
         specifier: workspace:*
         version: link:packages/eslint-config
@@ -424,7 +424,7 @@ importers:
     devDependencies:
       '@cloudflare/vitest-plugin':
         specifier: ^1.5.1
-        version: 1.5.1(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.12)(vitest@4.1.10)
+        version: 1.5.1(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.12)(vitest@4.1.10)
       firebase-tools:
         specifier: ^15.37.0
         version: 15.37.0(@types/node@26.6.11)(bare-buffer@3.7.3)
@@ -657,7 +657,7 @@ importers:
     devDependencies:
       '@cloudflare/vitest-plugin':
         specifier: ^1.5.1
-        version: 1.5.1(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.12)(vitest@4.1.10)
+        version: 1.5.1(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.12)(vitest@4.1.10)
       '@types/react':
         specifier: ^19.3.0
         version: 19.3.0
@@ -710,7 +710,7 @@ importers:
     devDependencies:
       '@cloudflare/vitest-plugin':
         specifier: ^1.5.1
-        version: 1.5.1(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.12)(vitest@4.1.10)
+        version: 1.5.1(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.12)(vitest@4.1.10)
       hono:
         specifier: ^4.11.5
         version: 4.12.28
@@ -1315,8 +1315,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@4.20260702.1':
-    resolution: {integrity: sha512-mOhf5TUEB1m2vPrxtqoIGfz0fUC9xyxRDx5gWHy5s+OCo6dcV+g7wI1R7gYCMFohhqF/2y2xeKVwMwCJjfn/WA==}
+  '@cloudflare/workers-types@5.20261214.1':
+    resolution: {integrity: sha512-31ZwUWHenjsDI5VVOqv3BGbgHbxw6GKOLrE9udoIhUAIOFbC9dbnt+zFc+nqtDGWd7hDV8xGu0ZJTCc05GEpSA==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -6131,11 +6131,11 @@ packages:
     resolution: {integrity: sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==}
     engines: {node: '>=14.0.0'}
 
-  tldts-core@7.6.8:
-    resolution: {integrity: sha512-CChhaCa8RBvOIB7nSEntIWHyh9OBUr0ZrrBEDRhBf8BqCeXqzZcDQMEArtwdMRPrgWNXNMburI7RbkPnrcaKQg==}
+  tldts-core@7.6.9:
+    resolution: {integrity: sha512-Zg/E+Ea4gdr/IyTKRb6oZIR5e5DmtHZxwaYZTd1reO0zF68TgmFBbBlVmmewzmT+qpFZ9U9jKKR/eLlThcBhjQ==}
 
-  tldts@7.6.8:
-    resolution: {integrity: sha512-ThrKz/7EJkhuYCHG89H9uWdrC22NGdmCVe741AiKpOTqVak56tpcx5U6GZGVS91tpOeuyNkrmlbuV5PumPgNdg==}
+  tldts@7.6.9:
+    resolution: {integrity: sha512-+fZ1JHVP1v8QVngQV2sh6E3gajCG6xB3rw8gteAud/JzE7zQn8THIA44Dtgz5maH7sjXpc6MHa5d7Q3QWBlCiQ==}
     hasBin: true
 
   tmp@0.2.7:
@@ -7111,13 +7111,13 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261103.1
 
-  '@cloudflare/vitest-plugin@1.5.1(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.12)(vitest@4.1.10)':
+  '@cloudflare/vitest-plugin@1.5.1(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.12)(vitest@4.1.10)':
     dependencies:
       cjs-module-lexer: 1.2.3
       esbuild: 0.28.2
       miniflare: 5.20261103.0-beta(@types/node@26.6.12)
       vitest: 4.1.10(@opentelemetry/api@1.9.1)(@types/node@26.6.5)(@vitest/coverage-istanbul@4.1.10)(msw@2.15.0(@types/node@26.6.12)(@typescript/typescript6@6.0.2))(vite@8.4.0(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
-      wrangler: 4.157.0(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.12)
+      wrangler: 4.157.0(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.12)
       zod: 4.6.6
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -7125,13 +7125,13 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@cloudflare/vitest-plugin@1.5.1(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.5)(vitest@4.1.10)':
+  '@cloudflare/vitest-plugin@1.5.1(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.5)(vitest@4.1.10)':
     dependencies:
       cjs-module-lexer: 1.2.3
       esbuild: 0.28.2
       miniflare: 5.20261103.0-beta(@types/node@26.6.5)
       vitest: 4.1.10(@opentelemetry/api@1.9.1)(@types/node@26.6.5)(@vitest/coverage-istanbul@4.1.10)(msw@2.15.0(@types/node@26.6.5)(@typescript/typescript6@6.0.2))(vite@8.4.0(@types/node@26.6.5)(esbuild@0.28.2)(yaml@2.9.1))
-      wrangler: 4.157.0(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.5)
+      wrangler: 4.157.0(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.5)
       zod: 4.6.6
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
@@ -7154,7 +7154,7 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261103.1':
     optional: true
 
-  '@cloudflare/workers-types@4.20260702.1': {}
+  '@cloudflare/workers-types@5.20261214.1': {}
 
   '@colors/colors@1.5.0':
     optional: true
@@ -12063,11 +12063,11 @@ snapshots:
 
   tinyrainbow@3.2.0: {}
 
-  tldts-core@7.6.8: {}
+  tldts-core@7.6.9: {}
 
-  tldts@7.6.8:
+  tldts@7.6.9:
     dependencies:
-      tldts-core: 7.6.8
+      tldts-core: 7.6.9
 
   tmp@0.2.7: {}
 
@@ -12083,7 +12083,7 @@ snapshots:
 
   tough-cookie@6.1.1:
     dependencies:
-      tldts: 7.6.8
+      tldts: 7.6.9
 
   toxic@1.0.1:
     dependencies:
@@ -12599,7 +12599,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261103.1
       '@cloudflare/workerd-windows-64': 1.20261103.1
 
-  wrangler@4.157.0(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.12):
+  wrangler@4.157.0(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.12):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.0
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261103.1)
@@ -12611,14 +12611,14 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20261103.1
     optionalDependencies:
-      '@cloudflare/workers-types': 4.20260702.1
+      '@cloudflare/workers-types': 5.20261214.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - '@types/node'
       - bufferutil
       - utf-8-validate
 
-  wrangler@4.157.0(@cloudflare/workers-types@4.20260702.1)(@types/node@26.6.5):
+  wrangler@4.157.0(@cloudflare/workers-types@5.20261214.1)(@types/node@26.6.5):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.0
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261103.1)
@@ -12630,7 +12630,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20261103.1
     optionalDependencies:
-      '@cloudflare/workers-types': 4.20260702.1
+      '@cloudflare/workers-types': 5.20261214.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - '@types/node'
